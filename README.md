@@ -16,5 +16,6 @@ A Python notebook for an AI and Cybersecurity project (`CSIT375`) that generates
 - **Matplotlib**
 
 ## How to Run
+https://colab.research.google.com/drive/12SYNAu3TUx7f485F-0e0oieN_9rBH9Oe?usp=sharing
 1. Open `CSIT375_Assignment.ipynb` in Google Colab or run it locally with `numpy`, `pandas`, and `matplotlib` installed.
 2. Run the cells in order to generate the dataset, verify the acceptance checks, and plot feature-versus-cost relationships.
