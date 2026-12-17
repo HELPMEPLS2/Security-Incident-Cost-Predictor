@@ -1,8 +1,6 @@
 # Security-Incident-Cost-Predictor
 Our project aims to build a simple AI model that estimates the financial cost of a cybersecurity incident. Instead of making a guess based on only one factor, the model uses six features about an incident. The final goal is to enter these features into the model and predict an estimated cost (in US dollars).
 
-# Security Incident Cost Predictor
-
 A Python notebook for an AI and Cybersecurity project (`CSIT375`) that generates a reproducible synthetic security incident dataset, validates data integrity, and explores how incident impact factors relate to total incident cost.
 
 ## Overview
